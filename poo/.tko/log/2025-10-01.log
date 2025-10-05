@@ -1,0 +1,58 @@
+2025-10-01 10:07:47, MOVE, v:1, k:animal, mode:PICK
+2025-10-01 10:07:51, EXEC, v:1, k:animal, mode:FREE, size:79
+2025-10-01 10:08:11, MOVE, v:1, k:animal, mode:PICK
+2025-10-01 10:08:14, EXEC, v:1, k:animal, mode:FREE
+2025-10-01 10:08:33, MOVE, v:1, k:animal, mode:PICK
+2025-10-01 10:08:34, EXEC, v:1, k:animal, mode:FULL, rate:0
+2025-10-01 10:08:40, EXEC, v:1, k:animal, mode:FULL, rate:0
+2025-10-01 10:08:42, EXEC, v:1, k:animal, mode:FULL, rate:0
+2025-10-01 10:08:43, EXEC, v:1, k:animal, mode:FULL, rate:0
+2025-10-01 10:08:44, EXEC, v:1, k:animal, mode:FULL, rate:0
+2025-10-01 10:08:45, EXEC, v:1, k:animal, mode:FULL, rate:0
+2025-10-01 10:13:05, EXEC, v:1, k:animal, mode:FULL, rate:0, size:55
+2025-10-01 10:13:07, EXEC, v:1, k:animal, mode:FULL, rate:0
+2025-10-01 10:13:07, EXEC, v:1, k:animal, mode:FULL, rate:0
+2025-10-01 10:13:08, EXEC, v:1, k:animal, mode:FULL, rate:0
+2025-10-01 10:13:10, EXEC, v:1, k:animal, mode:FULL, rate:0
+2025-10-01 10:13:37, EXEC, v:1, k:animal, mode:FULL, rate:0, size:55
+2025-10-01 10:13:40, EXEC, v:1, k:animal, mode:FULL, rate:0
+2025-10-01 10:13:41, EXEC, v:1, k:animal, mode:FULL, rate:0
+2025-10-01 10:13:42, EXEC, v:1, k:animal, mode:FULL, rate:0
+2025-10-01 10:13:49, MOVE, v:1, k:animal, mode:PICK
+2025-10-01 10:13:49, EXEC, v:1, k:animal, mode:FULL, rate:0
+2025-10-01 10:14:00, EXEC, v:1, k:animal, mode:FULL, rate:0, size:55
+2025-10-01 10:14:00, EXEC, v:1, k:animal, mode:FULL, rate:0, size:55
+2025-10-01 10:17:02, MOVE, v:1, k:animal, mode:PICK
+2025-10-01 10:17:03, EXEC, v:1, k:animal, mode:FULL, rate:100, size:50
+2025-10-01 10:17:09, EXEC, v:1, k:animal, mode:FULL, rate:100
+2025-10-01 10:18:40, MOVE, v:1, k:toalha, mode:PICK
+2025-10-01 10:18:42, EXEC, v:1, k:toalha, mode:LOCK, rate:0, size:51
+2025-10-01 10:18:43, EXEC, v:1, k:toalha, mode:LOCK, rate:0
+2025-10-01 10:20:46, EXEC, v:1, k:toalha, mode:LOCK, rate:0
+2025-10-01 10:41:49, MOVE, v:1, k:toalha, mode:PICK
+2025-10-01 10:41:50, EXEC, v:1, k:toalha, mode:LOCK, rate:100, size:64
+2025-10-01 10:41:53, EXEC, v:1, k:toalha, mode:LOCK, rate:100
+2025-10-01 10:41:54, EXEC, v:1, k:toalha, mode:LOCK, rate:100
+2025-10-01 10:41:54, EXEC, v:1, k:toalha, mode:LOCK, rate:100
+2025-10-01 10:41:54, EXEC, v:1, k:toalha, mode:LOCK, rate:100
+2025-10-01 10:41:54, EXEC, v:1, k:toalha, mode:LOCK, rate:100
+2025-10-01 10:41:55, EXEC, v:1, k:toalha, mode:LOCK, rate:100
+2025-10-01 10:41:55, EXEC, v:1, k:toalha, mode:LOCK, rate:100
+2025-10-01 10:46:07, MOVE, v:1, k:enxugar, mode:PICK
+2025-10-01 10:46:08, EXEC, v:1, k:enxugar, mode:FULL, rate:0, size:64
+2025-10-01 10:46:09, EXEC, v:1, k:enxugar, mode:FULL, rate:0
+2025-10-01 10:46:10, EXEC, v:1, k:enxugar, mode:FULL, rate:0
+2025-10-01 10:46:10, EXEC, v:1, k:enxugar, mode:FULL, rate:0
+2025-10-01 10:46:42, EXEC, v:1, k:enxugar, mode:FULL, rate:0, size:59
+2025-10-01 10:46:43, EXEC, v:1, k:enxugar, mode:FULL, rate:0
+2025-10-01 10:46:44, EXEC, v:1, k:enxugar, mode:FULL, rate:0
+2025-10-01 10:46:45, EXEC, v:1, k:enxugar, mode:FULL, rate:0
+2025-10-01 10:46:46, EXEC, v:1, k:enxugar, mode:FULL, rate:0
+2025-10-01 10:46:54, MOVE, v:1, k:enxugar, mode:PICK
+2025-10-01 10:46:55, EXEC, v:1, k:enxugar, mode:FULL, rate:0
+2025-10-01 10:47:11, EXEC, v:1, k:enxugar, mode:FULL, rate:0
+2025-10-01 10:47:48, EXEC, v:1, k:enxugar, mode:FULL, rate:0, size:59
+2025-10-01 10:48:00, EXEC, v:1, k:enxugar, mode:FULL, rate:0
+2025-10-01 10:48:01, EXEC, v:1, k:enxugar, mode:FULL, rate:0
+2025-10-01 10:48:24, EXEC, v:1, k:enxugar, mode:FULL, rate:100, size:59
+2025-10-01 10:48:39, MOVE, v:1, k:carro, mode:DOWN

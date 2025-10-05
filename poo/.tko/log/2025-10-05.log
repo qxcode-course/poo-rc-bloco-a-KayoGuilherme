@@ -1,0 +1,59 @@
+2025-10-05 12:37:59, MOVE, v:1, k:carro, mode:PICK
+2025-10-05 12:38:00, EXEC, v:1, k:carro, mode:FULL, rate:0, size:75
+2025-10-05 12:38:16, EXEC, v:1, k:carro, mode:FULL, rate:0, size:72
+2025-10-05 12:38:16, EXEC, v:1, k:carro, mode:FULL, rate:0, size:72
+2025-10-05 12:38:16, EXEC, v:1, k:carro, mode:FULL, rate:0, size:72
+2025-10-05 12:40:09, EXEC, v:1, k:carro, mode:FULL, rate:0, size:74
+2025-10-05 12:40:10, EXEC, v:1, k:carro, mode:FULL, rate:0
+2025-10-05 12:40:10, EXEC, v:1, k:carro, mode:FULL, rate:0
+2025-10-05 12:40:11, EXEC, v:1, k:carro, mode:FULL, rate:0
+2025-10-05 12:41:24, EXEC, v:1, k:carro, mode:FULL, rate:0, size:74
+2025-10-05 12:41:25, EXEC, v:1, k:carro, mode:FULL, rate:0
+2025-10-05 12:41:26, EXEC, v:1, k:carro, mode:FULL, rate:0
+2025-10-05 12:41:28, EXEC, v:1, k:carro, mode:FULL, rate:0
+2025-10-05 12:41:39, EXEC, v:1, k:carro, mode:FULL, rate:0, size:74
+2025-10-05 12:41:47, EXEC, v:1, k:carro, mode:FULL, rate:0, size:74
+2025-10-05 12:42:00, EXEC, v:1, k:carro, mode:FULL, rate:0, size:74
+2025-10-05 12:42:07, EXEC, v:1, k:carro, mode:FULL, rate:20, size:74
+2025-10-05 12:44:12, EXEC, v:1, k:carro, mode:FULL, rate:30, size:74
+2025-10-05 12:45:06, EXEC, v:1, k:carro, mode:FULL, rate:30, size:75
+2025-10-05 12:45:06, EXEC, v:1, k:carro, mode:FULL, rate:30, size:75
+2025-10-05 12:45:07, EXEC, v:1, k:carro, mode:FULL, rate:30, size:75
+2025-10-05 12:45:07, EXEC, v:1, k:carro, mode:FULL, rate:30, size:75
+2025-10-05 12:45:15, EXEC, v:1, k:carro, mode:FULL, rate:30, size:75
+2025-10-05 12:45:16, EXEC, v:1, k:carro, mode:FULL, rate:30
+2025-10-05 12:45:19, EXEC, v:1, k:carro, mode:FULL, rate:30
+2025-10-05 12:46:36, EXEC, v:1, k:carro, mode:FULL, rate:40, size:75
+2025-10-05 12:47:14, EXEC, v:1, k:carro, mode:FULL, rate:50, size:75
+2025-10-05 12:47:40, EXEC, v:1, k:carro, mode:FULL, rate:60, size:75
+2025-10-05 12:47:49, EXEC, v:1, k:carro, mode:FULL, rate:80, size:75
+2025-10-05 12:48:13, EXEC, v:1, k:carro, mode:FULL, rate:80, size:75
+2025-10-05 12:48:25, EXEC, v:1, k:carro, mode:FULL, rate:100, size:75
+2025-10-05 12:48:30, EXEC, v:1, k:carro, mode:FREE
+2025-10-05 12:48:47, MOVE, v:1, k:carro, mode:PICK
+2025-10-05 12:48:57, MOVE, v:1, k:carro, mode:BACK
+2025-10-05 12:50:33, SELF, v:1, k:carro, iagen:SIM, other:SIM, alone:8, study:10
+2025-10-05 12:50:56, SELF, v:1, k:toalha, human:SIM, alone:8, study:7
+2025-10-05 12:51:15, SELF, v:1, k:animal, human:SIM, alone:7, study:10
+2025-10-05 12:51:26, SELF, v:1, k:toalha, human:SIM, alone:8, study:7
+2025-10-05 12:51:27, MOVE, v:1, k:animal, mode:PICK
+2025-10-05 12:51:28, MOVE, v:1, k:animal, mode:BACK
+2025-10-05 12:51:32, SELF, v:1, k:animal, human:SIM, alone:7, study:10
+2025-10-05 12:51:35, SELF, v:1, k:carro, iagen:SIM, other:SIM, alone:8, study:10
+2025-10-05 12:51:38, MOVE, v:1, k:calculadora, mode:DOWN
+2025-10-05 12:52:56, MOVE, v:1, k:enxugar, mode:PICK
+2025-10-05 12:52:57, EXEC, v:1, k:enxugar, mode:FULL, rate:100
+2025-10-05 13:02:32, MOVE, v:1, k:enxugar, mode:BACK
+2025-10-05 13:02:33, MOVE, v:1, k:calculadora, mode:PICK
+2025-10-05 13:02:34, EXEC, v:1, k:calculadora, mode:FULL, rate:0, size:56
+2025-10-05 13:02:52, EXEC, v:1, k:calculadora, mode:FULL, rate:0, size:56
+2025-10-05 13:03:33, EXEC, v:1, k:calculadora, mode:FULL, rate:0, size:56
+2025-10-05 13:04:31, EXEC, v:1, k:calculadora, mode:FULL, rate:0, size:56
+2025-10-05 13:04:41, EXEC, v:1, k:calculadora, mode:FULL, rate:100, size:56
+2025-10-05 13:04:44, MOVE, v:1, k:calculadora, mode:BACK
+2025-10-05 13:05:19, SELF, v:1, k:calculadora, rate:100, human:SIM, iagen:NAO, guide:NAO, other:NAO, study:15
+2025-10-05 13:05:29, SELF, v:1, k:carro, human:NAO, iagen:SIM, guide:NAO, other:SIM, alone:8, study:10
+2025-10-05 13:05:31, MOVE, v:1, k:enxugar, mode:PICK
+2025-10-05 13:05:32, MOVE, v:1, k:enxugar, mode:BACK
+2025-10-05 13:05:44, SELF, v:1, k:enxugar, rate:100, human:SIM, iagen:NAO, guide:NAO, other:NAO, study:10
+2025-10-05 13:05:54, SELF, v:1, k:toalha, human:SIM, iagen:NAO, guide:NAO, other:NAO, alone:8, study:7

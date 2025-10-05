@@ -1,0 +1,29 @@
+{
+    "patches": [
+        {
+            "label": "2025-10-05_13-02-34",
+            "content": "@@ -87,11 +87,8 @@\n  = 0\n-.00\n %0A   \n",
+            "lines": "56"
+        },
+        {
+            "label": "2025-10-05_13-02-52",
+            "content": "@@ -83,16 +83,19 @@\n loat = 0\n+.00\n %0A       \n",
+            "lines": "56"
+        },
+        {
+            "label": "2025-10-05_13-03-33",
+            "content": "@@ -223,12 +223,8 @@\n play\n-:.2f\n %7D, b\n",
+            "lines": "56"
+        },
+        {
+            "label": "2025-10-05_13-04-31",
+            "content": "@@ -204,18 +204,17 @@\n %22display\n- =\n+:\n  %7Bself.d\n@@ -233,18 +233,17 @@\n  battery\n- =\n+:\n  %7Bself.b\n",
+            "lines": "56"
+        },
+        {
+            "label": "2025-10-05_13-04-41",
+            "content": "class Calculator:\n    def __init__(self, batteryMax: int):\n        self.display: float = 0\n        self.batteryMax: int = batteryMax\n        self.battery: int = 0\n\n    def __str__(self):\n        return f\"display = {self.display:.2f}, battery = {self.battery}\"\n\n    def charge(self, increment: int) -> None:\n        self.battery += increment\n        if self.battery > self.batteryMax:\n            self.battery = self.batteryMax\n\n    def sum(self, x: float, y: float):\n        if self.battery == 0:\n            print(\"fail: bateria insuficiente\")\n        else:\n            self.display = x + y\n            self.battery -= 1\n\n    def div(self, den: float, num: float):\n        if self.battery == 0:\n            print(\"fail: bateria insuficiente\")\n        elif num == 0:\n            print(\"fail: divisao por zero\")\n            self.battery -= 1\n        else:\n            self.display = den / num\n            self.battery -= 1\ndef main():\n    calculadora = Calculator(0)\n    while True:\n        line: str = input()\n        print(\"$\" + line)\n        args: list[str] = line.split(\" \")\n        if args[0] == \"end\":\n            break\n        elif args[0] == \"init\":\n            batteryMax = int(args[1])\n            calculadora = Calculator(batteryMax)\n        elif args[0] == \"charge\":\n            increment: int = int(args[1])\n            calculadora.charge(increment)\n        elif args[0] == \"sum\":\n            a: float = float(args[1])\n            b: float = float(args[2])\n            calculadora.sum(a, b)\n        elif args[0] == \"div\":\n            den: float = float(args[1])\n            num: float = float(args[2])\n            calculadora.div(den, num)\n        elif args[0] == \"show\":\n            print(calculadora)\n\nmain()",
+            "lines": "56"
+        }
+    ]
+}
